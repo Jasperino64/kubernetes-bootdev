@@ -29,6 +29,9 @@ kubectl get configmaps
 # Services forward requests to a group of pods
 # Gateway api
 kubectl get svc web-service -o yaml
+
+minikube tunnel -c
+minikube tunnel --bind-address="127.0.0.1" -c
 ```
 
 Thrashing Pods
